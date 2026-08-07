@@ -21,6 +21,9 @@ venv/
 node_modules/
 dist/
 
+# issue tracker persistent storage
+data/
+
 # OMC / agent session scratch state (not source)
 .omc/
 **/.omc/
