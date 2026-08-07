@@ -1,0 +1,15 @@
+[project]
+name = "wcount"
+version = "1.0.0"
+description = "CLI tool that counts lines, words, and characters from stdin"
+requires-python = ">=3.9"
+
+[project.scripts]
+wcount = "wcount.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["wcount*"]
